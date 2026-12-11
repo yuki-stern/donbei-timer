@@ -1,0 +1,5 @@
+name: "donbei_timer"
+title: "どん兵衛タイマー"
+description: "どん兵衛の種類をボタンや画像カードで選んで待ち時間を切り替え、時間になったら音声メッセージで声をかける。"
+category: "Work and knowledge"
+include_in_prompt: false

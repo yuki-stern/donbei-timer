@@ -1,0 +1,105 @@
+{
+  "version": "2026-12-12",
+  "note": "待ち時間は目安。必ず手元のパッケージ表示を優先。",
+  "variants": [
+    {
+      "id": "kitsune-udon",
+      "name": "きつねうどん",
+      "minutes": 5,
+      "color": "#c0392b",
+      "note": "おあげ",
+      "image": "assets/kitsune-udon.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "tempura-soba",
+      "name": "天ぷらそば",
+      "minutes": 3,
+      "color": "#2471a3",
+      "note": "天ぷら",
+      "image": "assets/tempura-soba.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "curry-udon",
+      "name": "カレーうどん",
+      "minutes": 5,
+      "color": "#b7950b",
+      "note": "カレー",
+      "image": "assets/curry-udon.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "niku-udon",
+      "name": "肉うどん",
+      "minutes": 5,
+      "color": "#7d3c98",
+      "note": "牛肉",
+      "image": "assets/niku-udon.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "oni-kakiage-udon",
+      "name": "鬼かき揚げうどん",
+      "minutes": 5,
+      "color": "#ca6f1e",
+      "note": "かき揚げ",
+      "image": "assets/oni-kakiage-udon.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "kamodashi-soba",
+      "name": "鴨だしそば",
+      "minutes": 3,
+      "color": "#117a65",
+      "note": "鴨だし",
+      "image": "assets/kamodashi-soba.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "saikyo-kitsune-udon",
+      "name": "最強 きつねうどん",
+      "minutes": 8,
+      "color": "#922b21",
+      "note": "極太・おあげ",
+      "image": "assets/saikyo-kitsune-udon.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "saikyo-kakiage-soba",
+      "name": "最強 かき揚げそば",
+      "minutes": 5,
+      "color": "#1a5276",
+      "note": "極太・かき揚げ",
+      "image": "assets/saikyo-kakiage-soba.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "saikyo-kamodashi-soba",
+      "name": "最強 鴨だしそば",
+      "minutes": 5,
+      "color": "#0e6251",
+      "note": "太そば・鴨だし",
+      "image": "assets/saikyo-kamodashi-soba.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "classic-kitsune-udon",
+      "name": "クラシック きつねうどん",
+      "minutes": 5,
+      "color": "#935116",
+      "note": "復刻",
+      "image": "assets/classic-kitsune-udon.svg",
+      "image_kind": "original-placeholder"
+    },
+    {
+      "id": "classic-tempura-soba",
+      "name": "クラシック 天ぷらそば",
+      "minutes": 5,
+      "color": "#2e86c1",
+      "note": "復刻",
+      "image": "assets/classic-tempura-soba.svg",
+      "image_kind": "original-placeholder"
+    }
+  ]
+}
